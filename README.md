@@ -7,9 +7,6 @@ MedVault AI is a role-based digital health-record application built for Smart In
 | Deployment | URL | Current status |
 |---|---|---|
 | Repository homepage / Render | [https://medvault-ai-fbul.onrender.com](https://medvault-ai-fbul.onrender.com) | DNS currently unavailable; the hostname could not be resolved during verification |
-| Previous Railway deployment | [https://medvault-ai-production.up.railway.app](https://medvault-ai-production.up.railway.app) | DNS currently unavailable; appears to be a stale deployment URL |
-
-> The application is not currently reachable from the two deployment hostnames recorded in this repository. The repository homepage metadata points to Render; the README previously recorded the Railway URL. Until the hosting service is restored, run MedVault locally with the instructions below.
 
 ## Demo access
 
