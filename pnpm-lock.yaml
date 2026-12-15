@@ -223,9 +223,6 @@ importers:
       '@radix-ui/react-tooltip':
         specifier: ^1.2.0
         version: 1.2.16(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@rollup/rollup-win32-x64-msvc':
-        specifier: ^4.63.1
-        version: 4.63.1
       '@tailwindcss/typography':
         specifier: ^0.5.15
         version: 0.5.20(tailwindcss@4.3.3)
@@ -3798,7 +3795,8 @@ snapshots:
   '@rollup/rollup-win32-x64-gnu@4.63.1':
     optional: true
 
-  '@rollup/rollup-win32-x64-msvc@4.63.1': {}
+  '@rollup/rollup-win32-x64-msvc@4.63.1':
+    optional: true
 
   '@scalar/helpers@0.10.0': {}
 
